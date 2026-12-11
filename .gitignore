@@ -4,3 +4,4 @@ node_modules
 *.vsix
 /packages
 CLAUDE.md
+/docs/
